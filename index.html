@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music player</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- HAMBURGER BUTTON -->
+
+    <div class="hamburger" id="hamburger"> <i class="fa-solid fa-bars"></i></div>
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+        <h2 class="logo"><i class="fa-solid fa-music"></i> My Music</h2>
+        <ul class="menu">
+            <li><i class="fa-solid fa-house"></i> Home </li>
+            <li><i class="fa-solid fa-magnifying-glass"></i> Search</li>
+            <li><i class="fa-solid fa-heart"></i> Liked Songs</li>
+            <li><i class="fa-solid fa-list"></i> Playlists</li>
+            <li><i class="fa-solid fa-clock-rotate-left"></i> Recently Played</li>
+            <li><i class="fa-solid fa-gear"></i> Settings</li>
+            <li><i class="fa-solid fa-user"></i> Profile</li>
+        </ul>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+        <h1 class="title">Feel The Music <i class="fa-solid fa-headphones"></i></h1>
+
+        <!-- MUSIC GALLERY -->
+
+        <div class="card-container">
+
+            <!-- CARD 1 -->
+
+            <div class="music-card">
+                <img src="pictures/fakira love in vietnam.jpg" alt="Song" id="cover">
+                <h3>Fakira-Love in Vietnam</h3>
+                <p>Varun Jain</p>
+                <button class="heart-btn"> <i class="fa-regular fa-heart"></i></button>
+                <button class="add-to-queue"> Add to queue</button>
+            </div>
+
+            <!-- CARD 2 -->
+             
+            <div class="music-card">
+                <img src="pictures/jutti meri.jpg" alt="Song" id="cover">
+                <h3>Jutti Meri</h3>
+                <p>Neha Bhasin</p>
+                <button class="heart-btn"> <i class="fa-regular fa-heart"></i></button>
+                <button class="add-to-queue"> Add to queue</button>
+            </div>       
+
+         <!-- CARD 3 -->
+            
+            <div class="music-card">
+                <img src="pictures/sahiba.jpg" alt="Song" id="cover">
+                <h3>Sahiba</h3>
+                <p>Aditya Rikhari</p>
+                <button class="heart-btn"> <i class="fa-regular fa-heart"></i></button>
+                <button class="add-to-queue"> Add to queue</button>
+            </div>
+
+            <!-- CARD 4 -->
+             
+            <div class="music-card">
+                <img src="pictures/funeral.jpg" alt="Song" id="cover">
+                <h3>Funeral</h3>
+                <p>Justin OH, Jantine</p>
+                <button class="heart-btn"> <i class="fa-regular fa-heart"></i></button>
+                <button class="add-to-queue"> Add to queue</button>
+            </div>
+
+            <!-- CARD 5 -->
+             
+            <div class="music-card">
+                <img src="pictures/warrior.jpg" alt="Song" id="cover">
+                <h3>Warrior</h3>
+                <p>Marin Hoxha, Maestro Chieves, Chris Linton</p>
+                <button class="heart-btn"> <i class="fa-regular fa-heart"></i></button>
+                <button class="add-to-queue"> Add to queue</button>
+            </div>
+
+            <!-- CARD 6 -->
+             
+            <div class="music-card">
+                <img src="pictures/Thodi-Si-Daaru.jpg" alt="Song" id="cover">
+                <h3>Thodi Si Daru</h3>
+                <p>AP Dhillon & Shreya Ghoshal</p>
+                <button class="heart-btn"> <i class="fa-regular fa-heart"></i></button>
+                <button class="add-to-queue"> Add to queue</button>
+            </div>
+        </div>
+    </main>
+
+    <!--  QUEUE PANEL -->
+
+    <aside class="right-panel">
+
+        <!--  PROFILE SECTION -->
+
+        <div class="profile-section">
+            <img src="pictures/profile pic.png" alt="Profile" class="profile-icon">
+        </div>
+
+        <!--  SEARCH BAR -->
+
+        <div class="search-section">
+            <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search music..." class="search-input">
+            </div>
+        </div>
+
+        <!--  QUEUE SECTION -->
+
+        <div class="queue-section">
+            <h3>Up Next</h3>
+            <ul class="queue-list">
+                <li 
+                    data-song="songs/Om_Namo_Bhagavate_Vasudevaya.mp3" 
+                    data-cover="pictures/om namo bhagavate vasudevaya.jpg" 
+                    data-artist=" Mahavtar Narsimha">
+                    <i class="fa-solid fa-music"></i> Om Namo Bhagavate Vasudevaya 
+                </li>
+                <li 
+                    data-song="songs/Teen_Baan_Ke_Dhari.mp3" 
+                    data-cover="pictures/teen baan ke dhaari.jpg" 
+                    data-artist="Chotu Singh Rawna">
+                    <i class="fa-solid fa-music"></i> Teen Baan Ke Dhari
+                </li>
+                <li 
+                    data-song="songs/Mann_Mera_Original_Version.mp3" 
+                    data-cover="pictures/mann mera.jpg" 
+                    data-artist="Gajendra Verma">
+                    <i class="fa-solid fa-music"></i> Mann Mera
+                </li>
+                <li 
+                    data-song="songs/Mashooqa.mp3" 
+                    data-cover="pictures/Mashooqa.jpg" 
+                    data-artist="Honey Singh and Charmee Zaveri ">
+                    <i class="fa-solid fa-music"></i> Mashooqa
+                </li>
+                <li 
+                    data-song="songs/Yeda_Yung.mp3" 
+                    data-cover="pictures/yeda yung.jpg" 
+                    data-artist="Yung Dsa">
+                    <i class="fa-solid fa-music"></i> Yeda Yung
+                </li>
+                <li 
+                    data-song="songs/Journey.mp3" 
+                    data-cover="pictures/journey.jpg" 
+                    data-artist="Sarrb and Rannviir">
+                    <i class="fa-solid fa-music"></i> Journey
+                </li>
+            </ul>
+        </div>
+    </aside>
+
+    <!-- LOGIN / SIGNUP POPUP -->
+
+    <div class="auth-overlay" id="authOverlay"></div>
+
+    <div class="auth-popup" id="authPopup">
+
+        <div class="auth-tabs">
+            <button class="auth-tab active" id="loginTab">Login</button>
+            <button class="auth-tab" id="signupTab">Signup</button>
+        </div>
+
+        <!-- LOGIN FORM -->
+
+        <form class="auth-form" id="loginForm">
+            <h2>Login</h2>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button class="auth-btn" type="submit">Login</button>
+        </form>
+
+        <!-- SIGNUP FORM -->
+
+        <form class="auth-form hidden" id="signupForm">
+            <h2>Signup</h2>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button class="auth-btn" type="submit">Signup</button>
+        </form>
+    </div>
+
+    <!-- FOOTER -->
+     
+    <div class="footer-player">
+
+        <div class="footer-now-playing">
+            <img class="footer-cover" src="" alt="">
+            <div class="footer-info">
+                <h4 class="footer-title">Song Title</h4>
+                <p class="footer-artist">Artist Name</p>
+            </div>
+        </div>
+
+        <div class="player-left">
+            <button class="control-btn shuffle"><i class="fa-solid fa-shuffle"></i></button>
+            <button class="control-btn rewind"><i class="fa-solid fa-rotate-left"></i></button>
+            <button class="control-btn prev"><i class="fa-solid fa-backward-fast"></i></button>
+            <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+            <button class="control-btn next"><i class="fa-solid fa-forward-fast"></i></button>
+        </div>
+
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+
+        <div class="volume-container">
+            <i class="fa-solid fa-volume-low"></i>
+            <input type="range" class="volume-slider" min="0" max="100" value="80">
+            <i class="fa-solid fa-volume-high"></i>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
